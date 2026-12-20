@@ -28,11 +28,14 @@ Click a preview to open the video with stereo audio. Both edits end on the foota
 
 | Process | Compare |
 | :---: | :---: |
-| [![Drop videos, choose an outro and select editing options](screenshots/process.png)](screenshots/process.png) | [![Choose an original video and its edit for comparison](screenshots/compare.png)](screenshots/compare.png) |
+| [![Drop a video, choose Smart Edit if needed and click Process & compare](screenshots/process.png)](screenshots/process.png) | [![Choose an original video and its edit for comparison](screenshots/compare.png)](screenshots/compare.png) |
 
-- **Edit one clip or a folder.** Set the framing, caption timing and outro for each clip. Keep the original shot order or allow cuts.
-- **Review a shot plan.** Optional ChatGPT editing shares sampled frames and timing with OpenAI. Video rendering stays on your PC.
-- **Try another version.** Each edit starts from the original. Keep the earlier versions and compare the new result on the same sample positions when available.
+- **Drop a video and click Process & compare.** Preview the edit, check all nine visual scores and see the audio difference separately. Framing, timing and audio checks run automatically.
+- **Smart Edit** uses your ChatGPT sign-in through Codex to plan cuts. Turning it on shares sample frames and timing with OpenAI. Rendering stays on your PC.
+- **Keep improving until all tests pass.** Click **Improve** to compare a new edit. If the scores don’t improve, your best version stays selected.
+- **Export → Save settings** reuses your preferences on the next video. Each clip gets its own picture and audio analysis. Choose a caption colour and export an SRT transcript when available.
+
+The desktop editor uses local speech recognition and checks for matching on-screen text. Caption masks start with white text on black.
 
 ## Test results
 
