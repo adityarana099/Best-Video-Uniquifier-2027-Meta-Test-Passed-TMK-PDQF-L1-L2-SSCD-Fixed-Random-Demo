@@ -33,7 +33,7 @@ Click a preview to open the video with stereo audio. Both edits end on the foota
 - **Drop a video and click Process & compare.** Preview the edit, check all nine visual scores and see the audio difference separately. Framing, timing and audio checks run automatically.
 - **Smart Edit** uses your ChatGPT sign-in through Codex to plan cuts. Turning it on shares sample frames and timing with OpenAI. Rendering stays on your PC.
 - **Keep improving until all tests pass.** Click **Improve** to compare a new edit. If the scores don’t improve, your best version stays selected.
-- **Export → Save settings** reuses your preferences on the next video. Each clip gets its own picture and audio analysis. Choose a caption colour and export an SRT transcript when available.
+- **Export → Save settings** reuses your preferences on the next video. Each clip gets its own picture and audio analysis. Preview caption and stroke colors independently before exporting. Save an SRT transcript when available.
 
 The desktop editor uses local speech recognition and checks for matching on-screen text. Caption masks start with white text on black.
 
@@ -56,6 +56,8 @@ The local test requires both TMK levels and all SSCD sample averages to be below
 <details>
 <summary><strong>View the 200 Applications comparison screen</strong></summary>
 
-![Detailed comparison showing both TMK levels and the fixed and random SSCD results](screenshots/results.png)
+[![Video preview beside the detailed comparison](screenshots/results.png)](https://raw.githubusercontent.com/adityarana099/Best-Video-Uniquifier-2027-Meta-Test-Passed-TMK-PDQF-L1-L2-SSCD-Fixed-Random-Demo/main/videos/200-applications-after.mp4)
+
+[Play the edit with sound](https://raw.githubusercontent.com/adityarana099/Best-Video-Uniquifier-2027-Meta-Test-Passed-TMK-PDQF-L1-L2-SSCD-Fixed-Random-Demo/main/videos/200-applications-after.mp4) · [Watch the original](videos/200-applications-before.mp4)
 
 </details>
