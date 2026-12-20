@@ -4,6 +4,26 @@ A Windows video editor for comparing an edit with its original. Inspect both ver
 
 **Public showcase** · The source code and application are private. “Passed” refers to two local comparisons using the tests below. Meta has not certified these results.
 
+## Before and after
+
+Click a preview to open the video with stereo audio. Both edits end on the footage itself, with the added logo animation removed.
+
+### 200 Applications
+
+| Before · 8.85 s | After · 8.97 s |
+| :---: | :---: |
+| [<img src="screenshots/200-applications-before.jpg" width="232" alt="200 Applications before editing">](https://raw.githubusercontent.com/adityarana099/Best-Video-Uniquifier-2027-Meta-Test-Passed-TMK-PDQF-L1-L2-SSCD-Fixed-Random-Demo/main/videos/200-applications-before.mp4) | [<img src="screenshots/200-applications-after.jpg" width="232" alt="200 Applications after editing">](https://raw.githubusercontent.com/adityarana099/Best-Video-Uniquifier-2027-Meta-Test-Passed-TMK-PDQF-L1-L2-SSCD-Fixed-Random-Demo/main/videos/200-applications-after.mp4) |
+| [Original MP4](videos/200-applications-before.mp4) | [Edited MP4](videos/200-applications-after.mp4) |
+
+### The AI App Test
+
+| Before · 44.35 s | After · 44.37 s |
+| :---: | :---: |
+| [<img src="screenshots/ai-app-test-before.jpg" width="232" alt="The AI App Test before editing">](https://raw.githubusercontent.com/adityarana099/Best-Video-Uniquifier-2027-Meta-Test-Passed-TMK-PDQF-L1-L2-SSCD-Fixed-Random-Demo/main/videos/ai-app-test-before.mp4) | [<img src="screenshots/ai-app-test-after.jpg" width="232" alt="The AI App Test after editing">](https://raw.githubusercontent.com/adityarana099/Best-Video-Uniquifier-2027-Meta-Test-Passed-TMK-PDQF-L1-L2-SSCD-Fixed-Random-Demo/main/videos/ai-app-test-after.mp4) |
+| [Original MP4](videos/ai-app-test-before.mp4) | [Edited MP4](videos/ai-app-test-after.mp4) |
+
+[Compare test results](#test-results)
+
 ## Smartly done
 
 | Process | Compare |
