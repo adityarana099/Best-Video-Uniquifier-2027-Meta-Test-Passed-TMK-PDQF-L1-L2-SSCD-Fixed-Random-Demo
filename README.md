@@ -28,10 +28,10 @@ Click a preview to open the video with stereo audio. Both edits end on the foota
 
 | Process | Compare |
 | :---: | :---: |
-| [![Drop a video, choose Smart Edit if needed and click Process & compare](screenshots/process.png)](screenshots/process.png) | [![Choose an original video and its edit for comparison](screenshots/compare.png)](screenshots/compare.png) |
+| [![Drop a video and click Process & compare](screenshots/process.png)](screenshots/process.png) | [![Choose an original video and its edit for comparison](screenshots/compare.png)](screenshots/compare.png) |
 
 - **Drop a video and click Process & compare.** Preview the edit, check all nine visual scores and see the audio difference separately. Framing, timing and audio checks run automatically.
-- **Smart Edit** uses your ChatGPT sign-in through Codex to plan cuts. Turning it on shares sample frames and timing with OpenAI. Rendering stays on your PC.
+- **Smart Edit runs on your PC.** It checks faces, screen demos and captions before choosing a crop. It keeps the original sequence unless you turn on **Options → Allow cuts**. Even then, it can leave a cutaway in place.
 - **Keep improving until all tests pass.** Click **Improve** to compare a new edit. If the scores don’t improve, your best version stays selected.
 - **Export → Save settings** reuses your preferences on the next video. Each clip gets its own picture and audio analysis. Preview caption and stroke colors independently before exporting. Save an SRT transcript when available.
 
